@@ -1,0 +1,16 @@
+/* Theme for the LeetCode card in README.md, loaded through its "sheets" option. */
+:root {
+  --bg-0: #0b0818;
+  --bg-1: #241a4d;
+  --bg-2: #3d2c78;
+  --bg-3: #241a4d;
+  --text-0: #f3ecff;
+  --text-1: #bdb4e2;
+  --text-2: #bdb4e2;
+  --text-3: #bdb4e2;
+  --color-0: #a855f7;
+  --color-1: #38a8ff;
+  --color-2: #a855f7;
+  --color-3: #ff5f9e;
+}
+#background { rx: 0; stroke-width: 2px; }

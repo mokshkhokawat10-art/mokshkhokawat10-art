@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="#stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#github-stats">GitHub stats</a> &nbsp;·&nbsp;
-  <a href="#projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#leetcode">LeetCode</a> &nbsp;·&nbsp;
-  <a href="#contributions">Contributions</a>
+  <a href="#user-content--stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#user-content--github-stats">GitHub stats</a> &nbsp;·&nbsp;
+  <a href="#user-content--projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#user-content--leetcode">LeetCode</a> &nbsp;·&nbsp;
+  <a href="#user-content--contributions">Contributions</a>
 </p>
 
 ## <img src="assets/icons/about.svg" width="24" height="24" alt=""> About
@@ -16,15 +16,15 @@ I'm **Moksh Khokhawat**, a B.Tech Computer Science Engineering student who learn
 
 <table>
   <tr>
-    <td width="36" align="center"><img src="assets/icons/learning.svg" width="36" height="36" alt=""></td>
+    <td width="64" align="center"><img src="assets/icons/learning.svg" width="36" height="36" alt=""></td>
     <td><b>Currently learning</b><br>Operating system internals, how neural networks work underneath the frameworks, and data structures and algorithms.</td>
   </tr>
   <tr>
-    <td width="36" align="center"><img src="assets/icons/interests.svg" width="36" height="36" alt=""></td>
+    <td width="64" align="center"><img src="assets/icons/interests.svg" width="36" height="36" alt=""></td>
     <td><b>Areas of interest</b><br>Software engineering, backend development, artificial intelligence, machine learning and system development.</td>
   </tr>
   <tr>
-    <td width="36" align="center"><img src="assets/icons/mindset.svg" width="36" height="36" alt=""></td>
+    <td width="64" align="center"><img src="assets/icons/mindset.svg" width="36" height="36" alt=""></td>
     <td><b>Mindset</b><br>Build a small version by hand first, then reach for the framework. Say plainly what works and what doesn't yet.</td>
   </tr>
 </table>

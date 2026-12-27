@@ -86,7 +86,7 @@ I'm **Moksh Khokhawat**, a B.Tech Computer Science Engineering student who learn
   <a href="https://github.com/mokshkhokawat10-art/VALKRYIE-OS"><img src="assets/projects/valkryie.svg" width="416" alt="VALKRYIE: an x86_64 operating system written from scratch that boots to its own desktop in QEMU. C++20, NASM, GRUB 2."></a>
   <a href="https://github.com/mokshkhokawat10-art/WOLFENSTEIN-3D"><img src="assets/projects/wolfenstein.svg" width="416" alt="WOLFENSTEIN 3D: a corridor shooter that began as a Python raycaster and now runs on Unity 6. C#."></a>
   <img src="assets/projects/railblock.svg" width="416" alt="RailBlock AI: schedules railway maintenance windows by merging track, power and signalling work into shared closures. Python, OR-Tools, FastAPI, React. Private repo.">
-  <img src="assets/projects/student-life-manager.svg" width="416" alt="Student Life Manager: a desktop home for timetable, tasks, attendance, expenses and notes. Python, CustomTkinter. Early prototype.">
+  <a href="https://github.com/mokshkhokawat10-art/NEURAL-NETWORK"><img src="assets/projects/neural-network.svg" width="416" alt="NEURAL NETWORK — FROM SCRATCH: the same network built four times, with manual forward propagation and backpropagation in NumPy, then TensorFlow, Keras and PyTorch. Compared on Iris, Breast Cancer and MNIST. Python, Deep Learning."></a>
 </p>
 
 <details>
@@ -100,11 +100,11 @@ I'm **Moksh Khokhawat**, a B.Tech Computer Science Engineering student who learn
 | [VALKRYIE](https://github.com/mokshkhokawat10-art/VALKRYIE-OS) | x86_64 kernel in freestanding C++20 with a desktop, user-mode programs, FAT32 and an IPv4 stack | Experimental, QEMU only. 0.2.0 plus networking |
 | [WOLFENSTEIN 3D](https://github.com/mokshkhokawat10-art/WOLFENSTEIN-3D) | Retro FPS in Unity 6 with enemy AI, wave combat and object pooling | In development |
 | RailBlock AI | Constraint optimiser (OR-Tools) that plans shared railway maintenance closures | Private repo |
-| Student Life Manager | Desktop app for timetable, tasks, attendance, expenses and notes | Interface prototype, not published |
+| [NEURAL NETWORK — FROM SCRATCH](https://github.com/mokshkhokawat10-art/NEURAL-NETWORK) | One network built four times: NumPy with manual forward and backpropagation, then TensorFlow, Keras and PyTorch, compared on Iris, Breast Cancer and MNIST | Runs locally |
 
 </details>
 
-Also worth a look: [NEURAL-NETWORK](https://github.com/mokshkhokawat10-art/NEURAL-NETWORK), the same network built four times from NumPy up to PyTorch, and [RALLY-X](https://github.com/mokshkhokawat10-art/RALLY-X), a Unity racing game.
+Also worth a look: [RALLY-X](https://github.com/mokshkhokawat10-art/RALLY-X), a Unity racing game.
 
 ## <img src="assets/icons/leetcode.svg" width="24" height="24" alt=""> LeetCode
 
